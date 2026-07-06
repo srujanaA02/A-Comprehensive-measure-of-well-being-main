@@ -132,7 +132,7 @@ hdi_predictor/
 
 ### 1️⃣ Clone or Copy the Repository
 ```bash
-cd C:\Users\User\.gemini\antigravity\scratch\hdi_predictor
+git clone https://github.com/srujanaA02/A-Comprehensive-measure-of-well-being-main.git
 ```
 
 ### 2️⃣ Set Up a Virtual Environment *(optional, recommended)*
